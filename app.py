@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 # ---------------------------
 # Replace with your Google Safe Browsing API key
-API_KEY = "AIzaSyAZ5MVfAbifhCezCCgBIw09lCKfCS0VsFw"
+API_KEY = "apikeyhere"
 SAFE_BROWSING_URL = f"https://safebrowsing.googleapis.com/v4/threatMatches:find?key={API_KEY}"
 # ---------------------------
 
@@ -62,3 +62,4 @@ def index():
 
 if __name__ == "__main__":
     app.run(debug=True)
+
